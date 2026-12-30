@@ -101,7 +101,7 @@ extern int ff_isom_write_av1c(AVIOContext *pb, const uint8_t *buf, int size,
         // moves to another display (like when an iPhone Duo is folded or unfolded)
         UIWindowScene* windowScene = _view.window.windowScene;
         if (windowScene != nil) {
-            CADisplayLink* displayLink = [windowScene displayLinkWithTarget:self selector:@selector(displayLinkCallback:)];
+            CADisplayLink* displayLink = [CADisplayLink displayLinkWithTarget:self selector:@selector(displayLinkCallback:)];
             if (displayLink != nil) {
                 return displayLink;
             }
